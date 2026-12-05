@@ -52,7 +52,6 @@ Each folder contains one solution per file.
 
 ## What I Learned
 
--How
 - [How a naive brute force solution was too slow, and what changed when I switched to DP or a better data structure]
 - [why a certain data structure fits a problem better than another]
 

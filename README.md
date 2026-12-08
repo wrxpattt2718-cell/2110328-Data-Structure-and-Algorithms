@@ -31,10 +31,10 @@ The course covers how common data structures work internally (by implementing th
 ```
 .
 ├── data-structures/
-│   ├── 01-intro-word-count/
+│   ├── 01-STL-Usage/
 │   ├── 02-pair-vector/
-│   ├── 03-complexity/
-│   ├── 04-stack-queue/
+│   ├── 03-stack/
+│   ├── 04-queue/
 │   ├── 05-priority-queue/
 │   ├── 06-list/
 │   └── 07-bst/
@@ -62,4 +62,4 @@ Problems are from the course grader. Solutions are shared for learning and portf
 ## Author
 
 Wirapat Maleehom — Computer Engineering and Digital Technology (CEDT), Chulalongkorn University
-[LinkedIn link] https://www.linkedin.com/in/wirapat-maleehom/
+https://www.linkedin.com/in/wirapat-maleehom/

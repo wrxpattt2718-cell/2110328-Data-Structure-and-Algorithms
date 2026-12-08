@@ -9,7 +9,7 @@ The course covers how common data structures work internally (by implementing th
 ### Part 1: Data Structures
 
 1. Intro and word count
-2. `pair` and `vector` (implementing `CP::pair`, `CP::vector`)
+2. `pair` and `vector` 
 3. Complexity analysis
 4. `stack` and `queue`
 5. `priority_queue` (heap)

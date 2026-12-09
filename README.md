@@ -37,7 +37,7 @@ The course covers how common data structures work internally (by implementing th
 │   ├── 04-queue/
 │   ├── 05-priority-queue/
 │   ├── 06-list/
-│   └── 07-bst/
+│   ├── 07-bst/
 │   └── practice-midterm/
 └── algorithm-design/
     ├── 01-brute-force/
@@ -46,7 +46,7 @@ The course covers how common data structures work internally (by implementing th
     ├── 04-dp/
     ├── 05-graph/
     ├── 06-mst-greedy/
-    └── 07-shortest-path/
+    ├── 07-shortest-path/
     └── practice-final/
 ```
 

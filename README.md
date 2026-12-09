@@ -50,7 +50,6 @@ The course covers how common data structures work internally (by implementing th
     └── practice-final/
 ```
 
-Each folder contains one solution per file.
 
 ## What I Learned
 

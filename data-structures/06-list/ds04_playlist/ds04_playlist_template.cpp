@@ -191,42 +191,6 @@ class list
 
     void reorder(int pos,std::vector<int> selected) {
       //write your code only here
-      node* ptr = mHeader->next; //แทรกตรงไหน
-      int count = 0;
-      for ( ; ptr != mHeader ; ptr = ptr->next) {
-        if (count == pos) {
-            break;
-        } else {
-            count++;
-        }
-      }
-
-      std::vector<node*> v;
-      for (auto &e : selected) {
-        int list = 0;
-        for (node* pt = mHeader->next; pt != mHeader; pt = pt->next) {
-            if (list == e) {
-                v.push_back(pt);
-            } else if (list > e) {
-                break;
-            }
-            list++;
-        }
-      }
-
-      for (auto &e : v) {
-        //e = each node
-
-        e->prev->next = e->next;
-        e->next->prev = e->prev; //ดึงโหนดออก
-
-        e->prev = ptr->prev;
-        ptr->prev->next = e;
-
-        e->next = ptr;
-        ptr->prev = e;
-      }
-
     }
 
 };

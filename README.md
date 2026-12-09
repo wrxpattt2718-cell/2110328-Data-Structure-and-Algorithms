@@ -8,10 +8,10 @@ The course covers how common data structures work internally (by implementing th
 
 ### Part 1: Data Structures
 
-1. Intro and word count
-2. `pair` and `vector` 
-3. Complexity analysis
-4. `stack` and `queue`
+1. STL usage
+2. `pair` and `vector`
+3. `stack`
+4. `queue`
 5. `priority_queue` (heap)
 6. `list` (linked list)
 7. Binary search tree (BST)
